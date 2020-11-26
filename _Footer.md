@@ -1,0 +1,1 @@
+Thanks for checking out the SCtech Encrypter/Decrypter
